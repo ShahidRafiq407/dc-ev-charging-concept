@@ -16,6 +16,14 @@ flowchart TD
 
 - The initial project entry records the charging use case. Electrical design and ratings are open.
 
+## Components
+
+The project record is at concept or design stage. The component selection remains open.
+
+## Pin assignments
+
+Pin allocation is pending in the available project records.
+
 ## Setup and verification
 
 1. Use the concept entry to identify the charging use case and record the intended design requirements.
@@ -24,3 +32,7 @@ flowchart TD
 ## Configuration notes
 
 - The project directory holds the concept title and has no implementation files or pin assignments.
+
+## Release notes
+
+- The original project directory contains the concept name. Components, firmware and prototype media remain open milestones.
