@@ -15,3 +15,12 @@ flowchart TD
 ## Project notes
 
 - The initial project entry records the charging use case. Electrical design and ratings are open.
+
+## Setup and verification
+
+1. Use the concept entry to identify the charging use case and record the intended design requirements.
+2. Add pin assignments after selecting a controller and recording a reviewed schematic.
+
+## Configuration notes
+
+- The project directory holds the concept title and has no implementation files or pin assignments.
